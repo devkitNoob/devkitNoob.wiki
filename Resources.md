@@ -1,0 +1,6 @@
+- Someone else's attempt at a complete rebuild from source:
+  - https://github.com/mid-kid/devkitpro-tool-packages
+  - https://github.com/mid-kid/devkitpro-pacman-packages
+  - https://github.com/mid-kid/devkitpro-wut-packages
+- Archive of upstream's tool-packages repo, preserving their crimes against packaging:
+  - https://wii.leseratte10.de/devkitPro/git/tool-packages
