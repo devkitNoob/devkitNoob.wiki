@@ -4,3 +4,8 @@
   - https://github.com/mid-kid/devkitpro-wut-packages
 - Archive of upstream's tool-packages repo, preserving their crimes against packaging:
   - https://wii.leseratte10.de/devkitPro/git/tool-packages
+- Alternative package repo for 3DS development:
+  - https://github.com/mikage-emu/conan-3ds
+- Resources on GCC specs:
+  - [GCC specs: an introduction](https://wozniak.ca/blog/2024/01/02/1/)
+  - [GCC specs for those deeply interested](https://wozniak.ca/blog/2024/01/09/1/)
